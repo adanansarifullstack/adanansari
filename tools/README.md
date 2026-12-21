@@ -2,9 +2,9 @@
 
 Three free Excel tools. No installation. No subscription.
 
-The first two are complete macro-enabled workbooks — open the file, enable macros, follow the built-in help sheet. The third is a single function you paste into your own workbook.
+The first two are complete macro-enabled workbooks: open the file, enable macros, follow the guide inside the file. The third is a single function you paste into your own workbook.
 
-> **Note on macros:** The two workbooks (`.xlsm`) are macro-enabled. After downloading, right-click the file → Properties → tick **Unblock** (Windows blocks macros in downloaded files by default), then open in Excel and enable macros. The Currency Converter is a `.txt` file — copy the code and paste it into a module (steps below).
+> **Note on macros:** The two workbooks (`.xlsm`) are macro-enabled. After downloading, right-click the file → Properties → tick **Unblock** (Windows blocks macros in downloaded files by default), then open in Excel and enable macros. The Currency Converter is a `.txt` file: copy the code and paste it into a module (steps below).
 
 ---
 
@@ -22,16 +22,16 @@ Built by an accountant who chases real debtors every week. Not a template. A wor
 
 Drop in your Tally ledger exports. The tool reads them for you. For every customer, it works out four things:
 
-- How fast they actually pay you — to the day
+- How fast they actually pay you, to the day
 - How much of their dues they have ever cleared
 - How old their unpaid balance really is
 - Whether their balance reconciles with your books
 
-Then it gives each customer a **risk score out of 100**. Safe customers get a recommended credit limit. Risky ones get a warning. Critical ones get flagged as projected bad debt — before the money is gone.
+Then it gives each customer a **risk score out of 100**. Safe customers get a recommended credit limit. Risky ones get a warning. Critical ones get flagged as projected bad debt, before the money is gone.
 
 There's more. Paste your full debtors list and it builds a **work queue**: top 10 biggest balances flagged first. Tick them off, the next 10 appear. You always know who to chase today.
 
-One click builds a management report — every metric explained in plain English, so your boss understands it without asking you. One click clears everything for the next cycle.
+One click builds a management report, with every metric explained in plain English, so your boss understands it without asking you. One click clears everything for the next cycle.
 
 ### How it will help
 
@@ -43,7 +43,7 @@ One click builds a management report — every metric explained in plain English
 
 ### Who is this for
 
-Accountants and credit controllers drowning in customer ledgers. Small business owners selling on credit without a credit policy. Trading businesses — building materials, FMCG, spare parts — where 20 customers hold 80% of your money. Finance managers who need to justify credit decisions on paper.
+Accountants and credit controllers drowning in customer ledgers. Small business owners selling on credit without a credit policy. Trading businesses (building materials, FMCG, spare parts) where 20 customers hold 80% of your money. Finance managers who need to justify credit decisions on paper.
 
 If you sell on credit and track it in Tally or Excel, this was built for you.
 
@@ -57,27 +57,27 @@ If you sell on credit and track it in Tally or Excel, this was built for you.
 
 A complete attendance and payroll system inside one Excel file.
 
-Employee database, attendance register, and salary calculation — connected and automated. No HR software fees. No learning curve. Just Excel, working harder than you thought it could.
+Employee database, attendance register, and salary calculation, connected and automated. No HR software fees. No learning curve. Just Excel, working harder than you thought it could.
 
 ### What it does
 
-- Keeps a proper **employee database — with photographs**. Add, update, or remove staff through simple forms, not messy cells.
+- Keeps a proper **employee database, with photographs**. Add, update, or remove staff through simple forms, not messy cells.
 - Tracks daily attendance in a clean register.
-- Does the part everyone dreads: the **payout calculation**. Attendance flows into salary automatically. Days worked, days absent, payable amount — computed, not typed.
-- An **admin lock** hides the sensitive sheets from casual eyes. One click hides, one click reveals.
-- A built-in **help sheet** means anyone on your team can run it.
+- Does the part everyone dreads: the **payout calculation**. Attendance flows into salary automatically. Days worked, days absent, payable amount: computed, not typed.
+- Prints a **payslip** for each person on one A4 page, with the amount in words.
+- Saves every month in a **pay history**. The Start Here sheet explains each step.
 
 ### How it will help
 
 - Salary day stops being a two-day exercise.
-- Attendance disputes end — the register is the record.
+- Attendance disputes end: the register is the record.
 - Calculation errors disappear, and so do the overpayments they cause.
 - New staff onboard in minutes with a proper database entry, photo included.
-- Your salary data stays private, even on a shared computer.
+- Every month stays on record: who was paid, how much and when.
 
 ### Who is this for
 
-Small and medium businesses running payroll manually. Shops, workshops, contractors, and trading firms with 5 to 100 staff. Accountants handling payroll for multiple clients. Any owner who has ever paid a salary twice — or late — because of a spreadsheet mess.
+Small and medium businesses running payroll manually. Shops, workshops, contractors, and trading firms with 5 to 100 staff. Accountants handling payroll for multiple clients. Any owner who has ever paid a salary twice (or late) because of a spreadsheet mess.
 
 If payroll eats your month-end, this gives it back.
 
@@ -85,13 +85,13 @@ If payroll eats your month-end, this gives it back.
 
 ## 3. Currency Converter (Amount in Words)
 
-**[⬇ Get the code — Currency-Converter.txt](https://github.com/adanansarifullstack/adanansari/raw/main/tools/Currency-Converter.txt)**
+**[⬇ Get the code: Currency-Converter.txt](https://github.com/adanansarifullstack/adanansari/raw/main/tools/Currency-Converter.txt)**
 
 ### What it is
 
-One Excel function that writes any amount in words — the way invoices and cheques demand it.
+One Excel function that writes any amount in words, the way invoices and cheques demand it.
 
-USD, AED and INR. Dollars and Cents, Dirhams and Fils, Rupees in Lakhs and Crores. Not a workbook to open — a single function you paste in once and keep forever.
+USD, AED and INR. Dollars and Cents, Dirhams and Fils, Rupees in Lakhs and Crores. Not a workbook to open: a single function you paste in once and keep forever.
 
 ### What it does
 
@@ -101,9 +101,9 @@ You type one formula. It hands back the words.
 - `=CurrencyInWords(500.75, "AED")` → Five Hundred Dirhams and Seventy Five Fils Only
 - `=CurrencyInWords(150000, "INR")` → One Lakh Fifty Thousand Rupees Only
 
-It knows each currency properly (Dollars/Cents, Dirhams/Fils, Rupees/Paise), uses the right number system for each (Millions and Billions for USD/AED, Lakhs and Crores for INR), reads the decimals as minor units, and closes every amount with **"Only"** — exactly how a cheque or invoice needs it. Leave the currency out — `=CurrencyInWords(100)` — and it defaults to USD.
+It knows each currency properly (Dollars/Cents, Dirhams/Fils, Rupees/Paise), uses the right number system for each (Millions and Billions for USD/AED, Lakhs and Crores for INR), reads the decimals as minor units, and closes every amount with **"Only"**, exactly how a cheque or invoice needs it. Leave the currency out (`=CurrencyInWords(100)`) and it defaults to USD.
 
-### Before you use it — about 60 seconds, one time
+### Before you use it: about 60 seconds, one time
 
 1. Open the code file and **copy everything** (Ctrl+A, then Ctrl+C).
 2. In your Excel workbook, press **Alt+F11** to open the VBA editor.
@@ -112,18 +112,18 @@ It knows each currency properly (Dollars/Cents, Dirhams/Fils, Rupees/Paise), use
 
 Then type `=CurrencyInWords(...)` in any cell. If a cell shows **#NAME?**, macros are off or the code wasn't pasted in.
 
-### Use it in any workbook — even .xlsx
+### Use it in any workbook, even .xlsx
 
-VBA can only live in a macro-enabled file (`.xlsm` / `.xlsb` / `.xlam`) — a plain `.xlsx` can't hold code. But the code doesn't have to sit in the file you type the formula in. Set it up **once** and the formula works in every workbook you open, `.xlsx` included:
+VBA can only live in a macro-enabled file (`.xlsm` / `.xlsb` / `.xlam`). A plain `.xlsx` can't hold code. But the code doesn't have to sit in the file you type the formula in. Set it up **once** and the formula works in every workbook you open, `.xlsx` included:
 
-**Option A — Personal Macro Workbook (this PC):**
+**Option A: Personal Macro Workbook (this PC)**
 
-1. No Personal Macro Workbook yet? Record any macro once with *Store macro in: Personal Macro Workbook*, then stop — that creates it.
+1. No Personal Macro Workbook yet? Record any macro once with *Store macro in: Personal Macro Workbook*, then stop. That creates it.
 2. Press Alt+F11. In the left pane, open **VBAProject (PERSONAL.XLSB) → Insert → Module**.
 3. Paste the code and press Ctrl+S (keep PERSONAL.XLSB when asked).
 4. `=CurrencyInWords(...)` now works in every workbook you open. (From another file Excel may show it as `PERSONAL.XLSB!CurrencyInWords(...)`.)
 
-**Option B — Excel Add-in (.xlam):**
+**Option B: Excel Add-in (.xlam)**
 
 1. Paste the code into a blank workbook's module (Alt+F11 → Insert → Module).
 2. **File → Save As → Excel Add-in (`*.xlam`)**.
@@ -135,8 +135,8 @@ VBA can only live in a macro-enabled file (`.xlsm` / `.xlsb` / `.xlam`) — a pl
 ### How it will help
 
 - Invoices, cheques and payment vouchers get their amount-in-words line without a second thought.
-- No more typing long amounts by hand — and no more mismatches between the figures and the words.
-- It works inside any workbook you already have — your invoice template, your voucher, your cheque sheet.
+- No more typing long amounts by hand, and no more mismatches between the figures and the words.
+- It works inside any workbook you already have: your invoice template, your voucher, your cheque sheet.
 - One function covers your UAE work and your India work both.
 
 ### Who is this for
