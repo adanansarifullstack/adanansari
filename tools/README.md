@@ -53,19 +53,29 @@ If you sell on credit and track it in Tally or Excel, this was built for you.
 
 **[⬇ Download Attendance-Salary-Sheet.xlsm](https://github.com/adanansarifullstack/adanansari/raw/main/tools/Attendance-Salary-Sheet.xlsm)**
 
+> **Admin password: `admin`.** It opens the Admin screen: companies, settings and locks. Change it before you add real staff: Admin, then **CHANGE PASSWORD**.
+
 ### What it is
 
 A complete attendance and payroll system inside one Excel file.
 
-Employee database, attendance register, and salary calculation, connected and automated. No HR software fees. No learning curve. Just Excel, working harder than you thought it could.
+Employee database, attendance register, payslips, payout and final settlement, connected and automated. No HR software fees. No learning curve. Just Excel, working harder than you thought it could.
 
 ### What it does
 
-- Keeps a proper **employee database, with photographs**. Add, update, or remove staff through simple forms, not messy cells.
-- Tracks daily attendance in a clean register.
-- Does the part everyone dreads: the **payout calculation**. Attendance flows into salary automatically. Days worked, days absent, payable amount: computed, not typed.
-- Prints a **payslip** for each person on one A4 page, with the amount in words.
-- Saves every month in a **pay history**. The Start Here sheet explains each step.
+- Keeps a proper **employee database, with photographs**. Add, change or find staff through simple forms, not messy cells.
+- Tracks attendance day by day: morning and evening shifts, plus overtime and night overtime hours.
+- Does the part everyone dreads: the **pay calculation**. Pay is worked out day by day, so a fully worked month pays exactly the salary. Overtime uses the UAE minimum rates, and you can change them on Admin.
+- Prints a **payslip** for each person on one A4 page, with the amount in words and a **PAID** stamp once they are paid.
+- Pays everyone for the month on one **Payout** screen, then saves every month in a **pay history**.
+- Works out **end-of-service gratuity and final pay** on the Settlement screen (for AED companies).
+- Runs payroll for **more than one company** from the same file.
+- Locks every formula. Only the yellow boxes take typing, so nobody breaks a calculation by accident.
+- Saves payslips, payouts and settlements as PDF, and exports the lists to Excel.
+
+### Before you start
+
+The companies, people and figures inside are made up, so you can try every button first. When you are ready for your own: Admin, then **CLEAR SAMPLE DATA**. The settings and the password stay.
 
 ### How it will help
 
